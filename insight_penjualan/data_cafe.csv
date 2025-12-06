@@ -1,0 +1,11 @@
+date,product,category,price,quantity,region,revenue
+2025-08-01,Espresso,Coffee,2.5,3,Jakarta,7.5
+2025-08-01,Latte,Coffee,3,2,Bandung,6
+2025-08-02,Green Tea,Tea,1.8,5,Jakarta,9
+2025-08-03,Donut,Snack,1.2,6,Surabaya,7.2
+2025-08-03,Espresso,Coffee,2.5,1,Bandung,2.5
+2025-08-04,Latte,Coffee,3,4,Jakarta,12
+2025-08-04,Donut,Snack,1.2,2,Jakarta,2.4
+2025-08-05,Croissant,Snack,1.5,3,Bandung,4.5
+2025-08-05,Green Tea,Tea,1.8,2,Surabaya,3.6
+2025-08-06,Espresso,Coffee,2.5,4,Surabaya,10
